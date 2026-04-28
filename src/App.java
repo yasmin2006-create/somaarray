@@ -1,3 +1,5 @@
+// YASMIN LOUISE FONTES GUIMARAES
+//1261935138
 public class App {
 public static  int somaArray(int[] array) {
 int soma = 0;
